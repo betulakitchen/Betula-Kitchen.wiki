@@ -41,17 +41,11 @@ A structured renovation workflow prevents budget overruns and unnecessary househ
 
 Older builder homes often feature poorly planned layouts with vast amounts of wasted corner space. Fortunately, modern design solves these spatial problems with ergonomic hardware.
 
-+-------------------------------------------------------------+
-|                      PARALLEL COUNTER 1                     |
-|           [ Refrigerator ]  ---  [ Meal Prep Area ]         |
-+-------------------------------------------------------------+
-                              ||
-                    Walkway (3.5 - 4.5 ft)
-                              ||
-+-------------------------------------------------------------+
-|           [ Sink / Wash ]   ---  [ Cooking Hob ]            |
-|                      PARALLEL COUNTER 2                     |
-+-------------------------------------------------------------+
+* **Parallel Counter 1:** Refrigerator and Meal Preparation Area
+
+* **Walkway:** 3.5–4.5 feet of clear space between the two counters.
+
+* **Parallel Counter 2:** Sink/Washing Area and Cooking Hob
 
 For example, installing double-walled tandem boxes replaces outdated wire baskets that sag under heavy cast-iron cookware. Additionally, pull-out pantry towers organize spices and dry groceries within a compact fifteen-inch footprint. If you have an open floor plan, consider integrating a premium modular kitchen setup with a breakfast counter. This configuration provides extra meal prep room and welcomes family members to sit together.
 
