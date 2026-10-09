@@ -52,15 +52,36 @@ For example, installing double-walled tandem boxes replaces outdated wire basket
 ## Selecting Durable Materials for Indian Cooking
 
 Indian cooking involves turmeric, mustard oil, and continuous water washing. Therefore, selecting high-performance raw materials is vital for lasting durability:
-+---------------------------+-----------------------------------+--------------------+--------------------+
-| Material / Component      | Recommended Zone Application      | Moisture Defense   | Maintenance Level  |
-+---------------------------+-----------------------------------+--------------------+--------------------+
-| IS 710 BWP Marine Plywood | Sink base, wet prep counters      | Outstanding        | Low                |
-| HDMR Board                | Overhead wall units & lofts       | High               | Low                |
-| High-Gloss Acrylic        | Exterior shutter facades          | High               | Simple wipe-down   |
-| Multi-Coat PU Paint       | Premium matte cabinets            | High               | Moderate           |
-| Engineered Quartz Stone   | Main kitchen worktops             | Stain & heat proof | Very low           |
-+---------------------------+-----------------------------------+--------------------+--------------------+
+
+**1. IS 710 BWP Marine Plywood**
+
+**Recommended Application:** Sink base cabinets and wet food-preparation areas.
+**Moisture Protection:** Outstanding resistance to moisture when properly manufactured, sealed, and installed.
+**Maintenance:** Low; inspect edges and joints periodically.
+
+**2. HDMR Board**
+
+**Recommended Application:** Overhead wall cabinets and loft units.
+**Moisture Protection:** High, depending on board grade and edge sealing.
+**Maintenance:** Low; keep surfaces clean and dry.
+
+**3. High-Gloss Acrylic**
+
+**Recommended Application:** Exterior cabinet shutters and decorative facades.
+**Moisture Protection:** Good surface resistance to moisture.
+**Maintenance:** Simple wipe-down with a soft cloth.
+
+**4. Multi-Coat PU Paint**
+
+**Recommended Application:** Premium matte-finish kitchen cabinets.
+**Moisture Protection:** Good when the coating is professionally applied and properly cured.
+**Maintenance:** Moderate; avoid abrasive cleaners to protect the finish.
+
+**5. Engineered Quartz Stone**
+
+**Recommended Application:** Main kitchen countertops and worktops.
+**Moisture Protection:** Low porosity and good stain resistance.
+**Maintenance:** Very low; use trivets or heat pads because excessive heat can damage the surface.
 
 Always insist on Boiling Water Proof (BWP) marine plywood certified under IS 710 for your sink base. This material prevents core swelling caused by minor plumbing leaks. For dry upper units, High-Density Moisture-Resistant (HDMR) boards offer smooth screw retention and structural strength.
 
